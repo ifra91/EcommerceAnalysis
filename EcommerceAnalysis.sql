@@ -59,7 +59,6 @@ group by customer_city,customer_state
 order by customer_count DESC;
 
 -- get % incs in the cost of orders from year 2017 to 2018, include month between jan to aug only
-
 -- calculate total payments per year
 -- create cte for lead function to calculate total previous year payment
 -- calculate percentage
@@ -101,7 +100,6 @@ order by customer_state;
 
 -- calculate days between to deliver each order from the order's purchase date as delivery time.
 -- calculate the difference in days between estimated and actual delivery date of an order
-
 -- calculate days between purchasing, delivering and estimated delivery
 
 select order_id,
